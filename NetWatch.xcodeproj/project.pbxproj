@@ -25,6 +25,7 @@
 /* Begin PBXFileReference section */
 		1006C1042EC076EA005D17DE /* NetWatch */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.executable"; includeInIndex = 0; path = NetWatch; sourceTree = BUILT_PRODUCTS_DIR; };
 		1006C1072EC076EA005D17DE /* main.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = main.swift; sourceTree = "<group>"; };
+		1006C10E2EC07756005D17DE /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -41,6 +42,7 @@
 		1006C0FB2EC076EA005D17DE = {
 			isa = PBXGroup;
 			children = (
+				1006C10E2EC07756005D17DE /* README.md */,
 				1006C1062EC076EA005D17DE /* NetWatch */,
 				1006C1052EC076EA005D17DE /* Products */,
 			);
